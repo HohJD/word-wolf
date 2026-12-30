@@ -1,6 +1,6 @@
-# Party Multiplayer Games
+# Party Games
 
-Eight party games for a group. React 19 + Vite, no build step beyond `vite`.
+[Play in your browser](https://jiadagames.vercel.app) · Eight games for a group, built with React and Vite.
 
 Most games are pass-and-play on one device. **Avalon** additionally supports
 online play, where each person joins a room from their own phone.
@@ -8,9 +8,9 @@ online play, where each person joins a room from their own phone.
 ## Running locally
 
 ```bash
-npm install
+npm ci
 npm run dev          # http://localhost:5173
-npm run dev -- --host  # also reachable from phones on the same wifi
+npm run build        # create the static site in dist/
 ```
 
 ## Online play (Avalon)
